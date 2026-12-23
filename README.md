@@ -20,5 +20,3 @@ This will start the Streamlit server and open the application in your default we
 #### Toxic Example 
 <img src="examples/toxic_example.PNG" height=300>
 
-#### Non-Toxic Example 
-<img src="examples/non_toxic_example.PNG" height=300>
