@@ -1,0 +1,4 @@
+streamlit>=1.41,<2
+onnxruntime>=1.20,<2
+tokenizers>=0.21,<1
+huggingface-hub>=0.28,<2
